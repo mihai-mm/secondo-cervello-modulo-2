@@ -1,8 +1,20 @@
-# Secondo Cervello Agentico - Lezione 1
+# Secondo Cervello Agentico - Modulo 2
 
-Benvenuto. Qui trovi tutto il materiale della prima lezione live: i tuoi primi due collaboratori AI, il **Commerciale** e l'**Account Manager**, e la tua **voce di scrittura**.
+Benvenuto. Qui trovi tutto il materiale del Modulo 2: i tuoi primi due collaboratori AI, il **Commerciale** e l'**Account Manager**, e la tua **voce di scrittura**.
 
-## Come si parte (3 mosse)
+## Come si parte
+
+**Il modo più semplice: lo fai fare a Claude.**
+
+1. Copia il link di questa pagina, dalla barra degli indirizzi del browser.
+2. Apri l'app di Claude in una conversazione nuova nella cartella del tuo vault.
+3. Incolla il link e scrivi: **«fammi fare ciò che c'è scritto qui dentro»**.
+
+Claude ti dice cosa scarica e dove lo mette, aspetta il tuo sì e poi ti guida lui, un passo alla volta.
+
+> Per Claude: scarica questa repo dentro `0-Inbox/` del vault (con `git clone` o con lo ZIP), annunciando prima cosa fai e aspettando il sì. Poi leggi `INIZIA QUI.md` nella cartella scaricata e seguilo.
+
+**Se preferisci farlo a mano (3 mosse).**
 
 1. **Scarica questa cartella**: bottone verde **Code** → **Download ZIP**, poi aprilo. (Se non sai come si fa, apri `Guida a GitHub.md`: te lo spiego in due minuti.)
 2. **Metti la cartella in `0-Inbox/` del tuo vault** e apri l'app di Claude nel vault. Claude lavora solo dentro il vault: una cartella lasciata nei Download non la legge.
@@ -11,7 +23,7 @@ Benvenuto. Qui trovi tutto il materiale della prima lezione live: i tuoi primi d
 ## Cosa ti serve
 
 - L'app di Claude per computer.
-- Il tuo vault della Lezione 0 (lo Starter Pack, con il tuo profilo già compilato). Se non l'hai finita, finisci prima quella: trovi tutto nella classroom su Skool.
+- Il tuo vault del Modulo 1 (lo Starter Pack, con il tuo profilo già compilato). Se non l'hai finito, finisci prima quello: trovi tutto nella classroom su Skool.
 
 ## Cosa c'è dentro
 
@@ -22,11 +34,11 @@ Benvenuto. Qui trovi tutto il materiale della prima lezione live: i tuoi primi d
   - *Anatomia di un prompt*: cosa mettere in una richiesta perché Claude lavori bene, e cosa non serve più.
   - *Anatomia di una skill*: di cosa è fatta una skill e i tre modi per costruirtene una.
 - **`Da usare con Claude/`**: i file che non leggi tu, li dai a Claude.
-  - *Crea una skill dalla tua attività*: l'esercitazione della lezione.
+  - *Crea una skill dalla tua attività*: l'esercitazione del modulo.
   - *Crea la tua skill recap-call* e *Crea il tuo stile di scrittura*: se non hai un'attività pronta.
   - *Controlla la tua skill*: quando hai creato la tua skill, Claude la controlla con otto domande e ti propone cosa migliorare.
   - Le **trascrizioni di esempio**: call finte ma realistiche, da usare come banco di prova. Serramenti Furlan e Tipografia Moretti sono call commerciali; Birrificio Tre Pini è una call operativa, per `/recap-call`.
-- **`skill-pronte/`**: la skill `recap-call` già fatta, come rete di sicurezza se ti blocchi. La strada consigliata resta costruirla con la guida.
+- **`skill-pronte/`**: le skill del modulo già fatte: `recap-discovery` e `crea-proposta`, quelle che vedi nei video, e `recap-call`. Sono la rete di sicurezza se ti blocchi; la strada consigliata resta costruirle con le guide.
 - **`Guida a GitHub.md`**: cos'è GitHub e come scarichi il materiale.
 
 ## Per chi finisce prima
@@ -35,7 +47,7 @@ Interroga il tuo archivio: chiedi a Claude «cosa avevamo concordato con questo 
 
 ## Il compito per casa
 
-Finisci la skill della tua attività, se non l'hai chiusa in aula, e usala su un caso vero di questa settimana. Non per esercizio: per lavoro. È lì che capisci quanto vale.
+Finisci la skill della tua attività e usala su un caso vero di questa settimana. Non per esercizio: per lavoro. È lì che capisci quanto vale.
 
 ## Se qualcosa non torna
 
@@ -43,5 +55,5 @@ Finisci la skill della tua attività, se non l'hai chiusa in aula, e usala su un
 - **Non trovi il pulsante `Code`?** Assicurati di essere sulla pagina principale del progetto: è il pulsante verde in alto a destra.
 - **Claude dice che non trova il file?** Quasi sempre la cartella non è dentro il vault. Controlla che sia in `0-Inbox/` e che tu abbia aperto Claude nella cartella del vault (quella con dentro `LEGGIMI.md`), non in un'altra.
 - **Il Mac blocca qualcosa?** Se ti chiede se «Claude» può accedere a Documenti, Scrivania o Download, consenti.
-- **Sei bloccato su una guida?** Dillo a Claude e mostragli lo screenshot. Per la skill `recap-call` c'è anche quella pronta in `skill-pronte/`.
-- Nel dubbio, scrivi nel gruppo WhatsApp del corso.
+- **Sei bloccato su una guida?** Dillo a Claude e mostragli lo screenshot. Le skill del modulo ci sono anche già pronte, in `skill-pronte/`.
+- Nel dubbio, scrivi nella community AlchemIA su Skool.

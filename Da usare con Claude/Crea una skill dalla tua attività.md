@@ -2,7 +2,7 @@
 
 Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo alla volta, a trasformare un'attività che ripeti spesso in una **skill** tua (nel tuo pacchetto le skill si chiamano anche procedure): un comando, per esempio `/preventivo-rapido`, che fa quel lavoro sempre allo stesso modo.
 
-È l'esercitazione della lezione: in aula la fai con Mihai che ti aiuta se ti blocchi. Se non finisci, la riprendi a casa da dove eri rimasto: in fondo a questo file c'è il registro dei passi.
+È l'esercitazione del modulo: la fai dopo aver visto i video. Se non finisci in una volta, la riprendi quando vuoi da dove eri rimasto: in fondo a questo file c'è il registro dei passi.
 
 Il metodo è quello che hai visto con `/recap-discovery`. Si riassume in una frase: **prima approvi un esempio, poi deleghi gli altri.**
 
@@ -16,11 +16,11 @@ Non devi sapere niente di tecnico. Ti servono un'attività vera e un esempio ver
 
 ## Cosa ti serve prima di partire
 
-- L'app di Claude per computer, con aperta la cartella del tuo vault (quella della Lezione 0).
+- L'app di Claude per computer, con aperta la cartella del tuo vault (quella del Modulo 1).
 - **Un'attività che fai spesso**, sempre quasi uguale: una risposta ai clienti, un preventivo, un report, un verbale, un riepilogo. Se ne hai più di una, scegline una sola.
 - **Un esempio vero di come la fai oggi**: il risultato finito (un'email già mandata, un documento già consegnato) e, se ce l'hai, ciò da cui parti (gli appunti, la richiesta del cliente, i dati).
 
-Se non hai un'attività in mente, o non hai finito la Lezione 0, non è un problema: guarda «Se non hai un'attività» più sotto.
+Se non hai un'attività in mente, o non hai finito il Modulo 1, non è un problema: guarda «Se non hai un'attività» più sotto.
 
 ## Come si usa
 
@@ -36,19 +36,18 @@ Da lì in poi Claude ti guida lui. Quando vuoi fermarti, basta dire "ci fermiamo
 
 Un'avvertenza: non chiedere di «smistare l'inbox» finché non hai finito. Questo file deve restare in `0-Inbox/`, perché Claude ci scrive il registro dei passi.
 
-## Se non hai un'attività, o non hai finito la Lezione 0
+## Se non hai un'attività, o non hai finito il Modulo 1
 
 Hai due strade, già pronte, che ti portano comunque a una skill funzionante o a una scheda utile:
 
 - **`/recap-call`**: dalla registrazione di una call, un recap ordinato con i compiti. Guida: Crea la tua skill recap-call. Ti serve una trascrizione: quella di esempio c'è.
 - **Lo `STYLE.md`**: la scheda del tuo modo di scrivere. Guida: Crea il tuo stile di scrittura.
 
-Se ti manca anche solo il vault della Lezione 0, finisci prima quella: serve una cartella con `CLAUDE.md`, `_claude/` e `0-Inbox/`.
+Se ti manca anche solo il vault del Modulo 1, finisci prima quello: serve una cartella con `CLAUDE.md`, `_claude/` e `0-Inbox/`.
 
 ## Se qualcosa non va
 
-- **In aula**: scrivilo in chat o alza la mano. Se il problema è di molti, lo risolviamo davanti a tutti. Se è solo tuo, ti aiuto a parte o nel gruppo WhatsApp del corso: non serve fermare tutti.
-- **A casa**: chiedi a Claude e mostragli lo screenshot, come nella Lezione 0.
+- **Se ti blocchi**: chiedi prima a Claude e mostragli lo screenshot, come nel Modulo 1. Se non basta, scrivi nella community AlchemIA su Skool.
 - Le richieste che puoi vedere: l'app può chiederti il permesso di scrivere dentro `.claude/` (succede al Passo 5, te lo spiega prima), e il Mac può chiederti se «Claude» può accedere a Documenti, Scrivania o Download (va consentito).
 
 ---
@@ -87,7 +86,7 @@ All'avvio:
 
 Dopo ogni passo: **annuncia** l'aggiornamento di questo file, spunta le caselle del passo con la data (`✅ AAAA-MM-GG`; un passo che non si applica si spunta con una nota «saltato: ...»), aggiorna le tre righe di «Dove sei» e aggiungi una riga in cima al registro, con ciò che serve per riprendere (attività scelta, nome del file di esempio, nome della skill, regole approvate). Poi chiedi: «continuiamo con il prossimo passo o ci fermiamo qui?».
 
-Se la persona si ferma: dille che la prossima volta basta aprire una conversazione nuova nella cartella del vault e scrivere la frase della sezione «Se non hai finito in aula».
+Se la persona si ferma: dille che la prossima volta basta aprire una conversazione nuova nella cartella del vault e scrivere la frase della sezione «Se ti sei fermato a metà».
 
 ---
 
@@ -99,7 +98,7 @@ Il lavoro che ripeti sempre uguale. È da lì che nasce una skill.
 
 - [ ] Claude chiede: «Quale lavoro ripeti spesso e vorresti non rifare ogni volta da capo?». Se la persona non sa scegliere, propone tre esempi presi da ciò che ha scritto in `_claude/PROFILO.md` (sezione «Cosa mi fa perdere tempo»), senza decidere al posto suo.
 - [ ] Verifica che l'attività sia adatta a una skill: la fai **spesso** (almeno una volta alla settimana, o ogni volta che c'è un nuovo cliente), il risultato ha **ogni volta più o meno la stessa forma**, e ne hai già un esempio fatto bene. Se invece la fai una volta sola o cambia ogni volta, è meglio un prompt: lo dice, e ne cerca un'altra insieme alla persona.
-- [ ] Se la persona non ha un'attività, o non ha finito la Lezione 0, Claude le propone le due strade della sezione «Se non hai un'attività»: la guida `/recap-call` o la guida allo `STYLE.md`. Si ferma qui, senza forzare.
+- [ ] Se la persona non ha un'attività, o non ha finito il Modulo 1, Claude le propone le due strade della sezione «Se non hai un'attività»: la guida `/recap-call` o la guida allo `STYLE.md`. Si ferma qui, senza forzare.
 - [ ] Claude riassume l'attività in quattro righe: **cosa ricevi** (l'input), **cosa produci** (il risultato), **per chi**, **ogni quanto**. Propone un nome per la skill (parole minuscole separate da trattini, per esempio `risposta-richiesta-info`).
 
 **Output atteso**: le quattro righe e il nome proposto, scritti nel registro in fondo a questo file.
@@ -164,7 +163,7 @@ Una skill vale se funziona senza di te accanto.
 - [ ] Scrivi `/nome-della-tua-skill` e dai un **secondo caso**: un altro cliente, un'altra richiesta, un altro dato. Non lo stesso del Passo 3. Meglio ancora se è un caso **a cui manca un dato** o un po' diverso dal solito: è lì che si vede se la skill ragiona o copia il modello.
 - [ ] Guarda il risultato: ha la forma che avevi approvato? Ha inventato qualcosa? Se mancava un dato, ha fatto ciò che avevi deciso al Passo 4? Ha chiesto prima di scrivere un file?
 - [ ] Se c'è da ritoccare, dillo a Claude nella stessa conversazione («correggi la skill nome: ...»): Claude propone la modifica e la scrive dopo il tuo sì. Poi riprova.
-- [ ] Quando ti torna, torna alla conversazione della guida e scrivi «provata» (se l'hai chiusa, apri una conversazione nuova e usa la frase della sezione «Se non hai finito in aula»): Claude spunta il passo.
+- [ ] Quando ti torna, torna alla conversazione della guida e scrivi «provata» (se l'hai chiusa, apri una conversazione nuova e usa la frase della sezione «Se ti sei fermato a metà»): Claude spunta il passo.
 
 **Output atteso**: un secondo risultato, prodotto dalla skill da sola, nella forma approvata.
 **Verifica**: confrontalo con l'esempio approvato al Passo 4. Non deve essere identico (il caso è diverso): deve avere la stessa forma e lo stesso tono.
@@ -182,13 +181,13 @@ Claude riepiloga in tre righe: quale attività hai trasformato, come si chiama l
 
 ### Compito per casa
 
-**Finisci la skill (se non l'hai finita in aula) e usala su un caso vero della settimana.** Non una prova: un lavoro che dovevi fare comunque. È la prova sul tuo lavoro che racconti **entro il 31/10**: cosa hai provato a costruire, cosa ha funzionato, cosa correggeresti. La racconti con un'email a Mihai entro sabato 31 ottobre alle 13:00.
+**Finisci la skill e usala su un caso vero della settimana.** Non una prova: un lavoro che dovevi fare comunque. Se vuoi, raccontalo a Mihai con un'email: cosa hai provato a costruire, cosa ha funzionato, cosa correggeresti.
 
 ---
 
-## Se non hai finito in aula
+## Se ti sei fermato a metà
 
-Niente panico: la guida è fatta per ripartire. A casa:
+Niente panico: la guida è fatta per ripartire. Quando vuoi riprendere:
 
 1. Apri l'app e una **conversazione nuova** nella cartella del vault.
 2. Scrivi:
@@ -199,7 +198,7 @@ Claude legge il registro, ti dice a che punto sei, e riparte **dal primo passo n
 
 Scrivi per intero la frase, compreso il nome del file: se scrivi solo «riprendiamo la guida», Claude potrebbe avviare un'altra guida (quella del primo giorno, se è ancora nel vault).
 
-Se hai perso il file, la repo della lezione contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub) e rimettilo in `0-Inbox/`. Il registro riparte da zero, ma la skill che hai già creato in `.claude/skills/` è ancora lì: dillo a Claude al Passo 1.
+Se hai perso il file, la repo del modulo contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub) e rimettilo in `0-Inbox/`. Il registro riparte da zero, ma la skill che hai già creato in `.claude/skills/` è ancora lì: dillo a Claude al Passo 1.
 
 ---
 

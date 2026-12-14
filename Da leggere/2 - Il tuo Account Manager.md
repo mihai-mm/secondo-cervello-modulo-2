@@ -1,6 +1,6 @@
 # Il tuo Account Manager
 
-Lezione 1, Parte B. Qui costruisci il secondo collaboratore: l'account manager, quello che si ricorda di ogni cliente: cosa vi siete detti, cosa avete deciso, a che punto siete. Non più "dove eravamo rimasti?".
+Modulo 2, Parte B. Qui costruisci il secondo collaboratore: l'account manager, quello che si ricorda di ogni cliente: cosa vi siete detti, cosa avete deciso, a che punto siete. Non più "dove eravamo rimasti?".
 
 ## Il problema che risolviamo
 
@@ -16,7 +16,7 @@ L'idea è semplice: **una cartella per ogni cliente**. Lì dentro vive tutto que
 
 Quando lavori su quel cliente, apri quella cartella e Claude ha sotto mano tutta la sua storia. Non gli devi rispiegare niente.
 
-La cartella del cliente ha la stessa forma del progetto che hai creato nella Lezione 0 (tappa 3 del pacchetto). Il tuo progetto è un lavoro vero; qui, per vedere come funziona, usiamo come esempio Serramenti Furlan:
+La cartella del cliente ha la stessa forma del progetto che hai creato nel Modulo 1 (tappa 3 del pacchetto). Il tuo progetto è un lavoro vero; qui, per vedere come funziona, usiamo come esempio Serramenti Furlan:
 
 ```
 1-Projects/Serramenti Furlan/
@@ -31,7 +31,7 @@ La cartella del cliente ha la stessa forma del progetto che hai creato nella Lez
 
 I tre file in alto ci sono sempre. Le cartelle `calls/`, `reports/`, `materials/` e `attivita/` nascono quando servono: non vanno create in anticipo.
 
-L'ultima, `attivita/`, è il diario che usi già dal pacchetto: lo approfondiamo la prossima volta.
+L'ultima, `attivita/`, è il diario che usi già dal pacchetto: lo approfondiamo nel prossimo modulo.
 
 ## Interroga il tuo archivio
 
@@ -47,7 +47,7 @@ Tre cose da sapere:
 - Se un'informazione non c'è, ti dice che non c'è: non la inventa.
 - Distingue una **richiesta** del cliente da una **decisione** che hai preso tu. Quello che chiede un cliente resta una richiesta finché non decidi.
 
-La stessa domanda funziona sul tuo progetto della Lezione 0: cambia solo il nome.
+La stessa domanda funziona sul tuo progetto del Modulo 1: cambia solo il nome.
 
 ## Le memorie del tuo collaboratore
 
@@ -55,7 +55,7 @@ Il tuo collaboratore ha due livelli di memoria: quello che vale **sempre** e que
 
 **Il livello del vault** (vale ovunque, con qualsiasi cliente). È il `CLAUDE.md` del vault, che a ogni conversazione carica:
 
-- **`_claude/PROFILO.md`**: **chi sei**: il tuo lavoro, con chi lavori. (Fatto nella Lezione 0.)
+- **`_claude/PROFILO.md`**: **chi sei**: il tuo lavoro, con chi lavori. (Fatto nel Modulo 1.)
 - **`_claude/SOUL.md`**: **come lavora l'assistente**: franco, concreto, che non decide al posto tuo. (Già scritto nel pacchetto.)
 - **`_claude/STYLE.md`**: **come scrivi**: la tua voce. (Lo costruisci con la guida Crea il tuo stile di scrittura.)
 
@@ -99,7 +99,7 @@ Il recap si salva dentro la cartella del cliente, in `calls/`, accanto alla tras
 
 ## Come la costruisci
 
-In aula vedi il concetto e lo schema; la skill la costruisci tu. Il metodo l'hai già visto con `/recap-discovery`: il recap a mano una volta, lo correggi e lo approvi, poi dici "trasformalo in una skill". Per essere condotto passo dopo passo hai una guida: Crea la tua skill recap-call. La trovi già in `0-Inbox/`, nella cartella che hai scaricato: la dai a Claude e lui ti accompagna.
+Nei video vedi il concetto e lo schema; la skill la costruisci tu. Il metodo l'hai già visto con `/recap-discovery`: il recap a mano una volta, lo correggi e lo approvi, poi dici "trasformalo in una skill". Per essere condotto passo dopo passo hai una guida: Crea la tua skill recap-call. La trovi già in `0-Inbox/`, nella cartella che hai scaricato: la dai a Claude e lui ti accompagna.
 
 Nell'esercitazione finale fai la stessa cosa con una skill tua, partendo da un'attività che ripeti spesso: la guida è Crea una skill dalla tua attività.
 

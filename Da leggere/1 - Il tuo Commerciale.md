@@ -1,6 +1,6 @@
 # Il tuo Commerciale
 
-Lezione 1, Parte A. Qui costruisci il primo collaboratore del tuo team AI: il commerciale, quello che dalla registrazione di una call tira fuori una proposta pronta da inviare, scritta come la scriveresti tu.
+Modulo 2, Parte A. Qui costruisci il primo collaboratore del tuo team AI: il commerciale, quello che dalla registrazione di una call tira fuori una proposta pronta da inviare, scritta come la scriveresti tu.
 
 ## Il problema che risolviamo
 
@@ -26,7 +26,7 @@ Funzionano allo stesso modo: apri uno dei due, lo colleghi al tuo calendario, e 
 ## Il flusso, in pratica
 
 1. Registri la call con Fathom (o Granola).
-2. Metti la trascrizione in `0-Inbox/`, la casella in entrata del tuo vault (quella che conosci dalla Lezione 0).
+2. Metti la trascrizione in `0-Inbox/`, la casella in entrata del tuo vault (quella che conosci dal Modulo 1).
 3. Lanci la skill.
 4. Da qui non scrivi più niente: la skill ti propone la cartella di quel cliente (nel modello che già conosci: `1-Projects/Nome cliente/`, con `CLAUDE.md`, `MEMORY.md` e la mappa), la crea dopo il tuo sì, ci mette dentro la trascrizione (in `calls/`) e ti scrive il recap. La proposta nasce subito dopo con la seconda skill, `/crea-proposta`, e la trovi in `reports/`.
 
@@ -99,7 +99,7 @@ Il secondo punto è quello che ti fa arrivare alla proposta sapendo già dove pr
 
 ## Dalla prima skill alla seconda
 
-Con lo stesso metodo costruirai poi la seconda skill, **`/crea-proposta`**, che dal recap genera la proposta vera e propria. Questa seconda la costruiamo col **Plan Mode**: Claude ti mostra il piano prima di scrivere, così correggi prima e non dopo. Il Plan Mode è una delle modalità dell'app (le altre sono Manual, Accept edits, Auto e Bypass permissions): lo scegli dal selettore accanto al tasto di invio, oppure con Cmd+Shift+M. Vale solo per la conversazione in corso. I dettagli, e la differenza con quello che il tuo pacchetto fa già in Auto, sono in Anatomia di una skill.
+Con lo stesso metodo costruirai poi la seconda skill, **`/crea-proposta`**, che dal recap genera la proposta vera e propria. Questa seconda la costruiamo col **Plan Mode**: Claude ti mostra il piano prima di scrivere, così correggi prima e non dopo. Il Plan Mode è una delle modalità dell'app (le altre sono Manual, Accept edits, Auto e Bypass permissions): lo scegli dal selettore accanto al tasto di invio, oppure con Cmd+Shift+M. Vale solo per la conversazione in corso. I dettagli, e la differenza con quello che il tuo pacchetto fa già in Auto, sono in Anatomia di una skill. Se vuoi partire subito, `/recap-discovery` e `/crea-proposta` già fatte sono in `skill-pronte/`.
 
 ## La proposta: le 6 sezioni, sempre le stesse
 
@@ -130,7 +130,7 @@ Attenzione: se vedi dei buchi tipo `[Nome]` o `[recapiti]`, quelli non sono il d
 
 ## Le due schede: chi sei e come scrivi
 
-Nella Lezione 0 hai raccontato a Claude **chi sei**: il tuo lavoro, con chi lavori, come preferisci lavorare. Sta in `_claude/PROFILO.md`, accanto a `_claude/SOUL.md` (come lavora l'assistente). Il `CLAUDE.md` del vault li carica da solo a ogni conversazione, con due righe in cima: `@_claude/SOUL.md` e `@_claude/PROFILO.md`.
+Nel Modulo 1 hai raccontato a Claude **chi sei**: il tuo lavoro, con chi lavori, come preferisci lavorare. Sta in `_claude/PROFILO.md`, accanto a `_claude/SOUL.md` (come lavora l'assistente). Il `CLAUDE.md` del vault li carica da solo a ogni conversazione, con due righe in cima: `@_claude/SOUL.md` e `@_claude/PROFILO.md`.
 
 Quello che gli manca è una scheda in più: **come scrivi**, cioè la tua voce, le parole che usi e quelle che eviti, quanto vai dritto al punto. Questa scheda si chiama **STYLE.md** e sta nello stesso posto: `_claude/STYLE.md`.
 

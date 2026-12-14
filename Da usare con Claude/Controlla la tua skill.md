@@ -38,7 +38,7 @@ Se non ricordi il nome, scrivi solo «controlla la mia skill»: Claude ti mostra
 
 - **Claude non trova la skill?** Controlla di aver aperto la conversazione nella cartella del vault: la skill sta in `.claude/skills/`, dentro il vault.
 - **Dopo una correzione la skill non cambia?** Apri una conversazione nuova e riprova. Se il comando non compare nel menu `/`, scrivi `/reload-skills`.
-- Nel dubbio, mostra lo screenshot a Claude o scrivi nel gruppo WhatsApp del corso.
+- Nel dubbio, mostra lo screenshot a Claude o scrivi nella community AlchemIA su Skool.
 
 ---
 
@@ -55,7 +55,7 @@ Se non ricordi il nome, scrivi solo «controlla la mia skill»: Claude ti mostra
 
 ### Come condurre
 
-1. **Trova la skill.** Controlla di essere nel vault (contiene `LEGGIMI.md`, `CLAUDE.md` e le cartelle da `0-Inbox` a `4-Archives`). Se la persona ha dato il nome, apri `.claude/skills/<nome>/SKILL.md`. Se no, elenca le skill in `.claude/skills/` e chiedi quale ha creato: non provare a indovinare quali sono del pacchetto della Lezione 0.
+1. **Trova la skill.** Controlla di essere nel vault (contiene `LEGGIMI.md`, `CLAUDE.md` e le cartelle da `0-Inbox` a `4-Archives`). Se la persona ha dato il nome, apri `.claude/skills/<nome>/SKILL.md`. Se no, elenca le skill in `.claude/skills/` e chiedi quale ha creato: non provare a indovinare quali sono del pacchetto del Modulo 1.
 2. **Leggi la skill per intero**, compresi gli altri file nella sua cartella.
 3. **Rispondi alle otto domande** in una tabella: domanda, sì / in parte / no, motivo in una riga con la frase della skill. Criteri:
    - Domanda 1: dal nome si capisce cosa fa o cosa produce, con parole di tutti i giorni (`/preventivo-rapido` va bene; `/skill-1` o `/aiuto` no).

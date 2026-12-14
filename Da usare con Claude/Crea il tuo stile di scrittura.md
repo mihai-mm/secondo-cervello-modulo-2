@@ -10,7 +10,7 @@ Non devi sapere niente di tecnico. Devi solo avere alcuni testi che hai già scr
 
 Quando chiedi a Claude di scriverti un'email, lui la scrive in modo corretto ma generico: stesse aperture, stesse frasi fatte, stesso entusiasmo di plastica. Si capisce lontano un miglio che è AI, e il cliente lo nota.
 
-Il motivo è semplice: Claude non sa ancora *come scrivi tu*. Nella Lezione 0 gli hai detto **chi sei** (`_claude/PROFILO.md`). Adesso gli dici **come scrivi**: una scheda in più, lo `STYLE.md`.
+Il motivo è semplice: Claude non sa ancora *come scrivi tu*. Nel Modulo 1 gli hai detto **chi sei** (`_claude/PROFILO.md`). Adesso gli dici **come scrivi**: una scheda in più, lo `STYLE.md`.
 
 Non si costruisce a tavolino descrivendo il proprio tono ("professionale ma cordiale" non vuol dire niente). Si costruisce partendo dai testi che hai già scritto: Claude li legge e tira fuori il tuo modo di scrivere da solo.
 
@@ -24,7 +24,7 @@ Non si costruisce a tavolino descrivendo il proprio tono ("professionale ma cord
 
 ## Cosa ti serve
 
-- L'app di Claude per computer, con aperta la cartella del tuo vault (quella della Lezione 0).
+- L'app di Claude per computer, con aperta la cartella del tuo vault (quella del Modulo 1).
 - **8-10 testi che hai scritto tu**, dove suoni come te: email a clienti, messaggi WhatsApp di lavoro, post. Vanno bene anche 4-5. Li incollerai in chat quando Claude te li chiede.
 
 ## Come si usa
@@ -40,8 +40,7 @@ Un'avvertenza: non chiedere di «smistare l'inbox» finché non hai finito. Ques
 
 ## Se qualcosa non va
 
-- **In aula**: scrivilo in chat o alza la mano. Se il problema è di molti, lo risolviamo davanti a tutti. Se è solo tuo, ti aiuto a parte o nel gruppo WhatsApp del corso: non serve fermare tutti.
-- **A casa**: chiedi a Claude e mostragli lo screenshot, come nella Lezione 0.
+- **Se ti blocchi**: chiedi prima a Claude e mostragli lo screenshot, come nel Modulo 1. Se non basta, scrivi nella community AlchemIA su Skool.
 - Le richieste che puoi vedere: l'app ti chiederà il permesso di modificare il `CLAUDE.md` all'ultimo passaggio, e il Mac può chiederti se «Claude» può accedere a Documenti, Scrivania o Download. In entrambi i casi va consentito.
 
 ## Se non hai finito
@@ -54,7 +53,7 @@ Claude legge il registro, ti dice a che punto sei e riparte **dal primo passaggi
 
 Se ti sei fermato prima del salvataggio, la bozza dello `STYLE.md` non esiste ancora: si riparte dai tuoi testi. Quelli salvati in `0-Inbox/` sono ancora lì; quelli incollati in chat vanno incollati di nuovo.
 
-Se hai perso il file, la repo della lezione contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub). Il registro riparte da zero, ma uno `STYLE.md` già salvato in `_claude/` resta lì: dillo a Claude all'inizio.
+Se hai perso il file, la repo del modulo contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub). Il registro riparte da zero, ma uno `STYLE.md` già salvato in `_claude/` resta lì: dillo a Claude all'inizio.
 
 ---
 

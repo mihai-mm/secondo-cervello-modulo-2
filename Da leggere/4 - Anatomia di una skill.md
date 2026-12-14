@@ -38,13 +38,13 @@ Una volta scritta, la skill è **subito disponibile**, senza riavviare niente: l
 
 Fai il lavoro come lo faresti comunque, a mano, dentro la chat. Leggi il risultato, dici a Claude cosa togliere e cosa aggiungere, e quando ti torna lo approvi. Solo allora dici: "fanne una skill". Lui prende il processo che hai appena fatto, già approvato da te, e lo cristallizza in un comando.
 
-È il modo più naturale: la skill nasce da qualcosa che hai già visto funzionare. **Prima approvi un esempio, poi deleghi gli altri.** È quello che hai visto oggi con `/recap-discovery`.
+È il modo più naturale: la skill nasce da qualcosa che hai già visto funzionare. **Prima approvi un esempio, poi deleghi gli altri.** È quello che hai visto nei video con `/recap-discovery`.
 
 ### 2. La costruisci col Plan Mode
 
 Descrivi a Claude cosa vuoi ottenere. Prima di scrivere qualsiasi cosa, lui ti mostra **il piano**: come ha intenzione di costruirla. Tu lo leggi, lo approvi (o lo correggi), e solo dopo Claude la scrive.
 
-Utile quando la skill è più articolata e vuoi controllare la direzione prima che parta. È il modo che useremo per `/crea-proposta`.
+Utile quando la skill è più articolata e vuoi controllare la direzione prima che parta. È il modo usato nei video per `/crea-proposta`.
 
 Il Plan Mode è una delle **modalità** dell'app: Manual, Accept edits, Plan, Auto, Bypass permissions. Si sceglie dal selettore accanto al tasto di invio, oppure con Cmd+Shift+M, e vale solo per la conversazione in corso: in quelle nuove non resta attivo.
 
@@ -56,7 +56,7 @@ Molte skill utili le ha già scritte qualcun altro. Le trovi nella community di 
 
 Una skill è un file di istruzioni: prima di usare quella di qualcun altro, aprila e leggila, o chiedi a Claude di spiegarti cosa fa.
 
-È così che è stata presa la skill che genera i diagrammi delle slide della lezione. https://github.com/coleam00/excalidraw-diagram-skill
+È così che è stata presa la skill che genera i diagrammi delle slide del corso. https://github.com/coleam00/excalidraw-diagram-skill
 
 Esiste anche una skill che crea le skill: si installa come **plugin**, un componente aggiuntivo di Claude Code. Non serve per cominciare; sapere che c'è basta.
 

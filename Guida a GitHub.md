@@ -23,13 +23,13 @@ Due motivi:
 - **README**: la pagina di benvenuto, quella che si apre da sola quando entri in un repo (l'hai già vista aprendo questo).
 - **Code** (il pulsante verde in alto): il pulsante da cui scarichi. Lì dentro trovi "Download ZIP".
 - **Download ZIP**: scarica tutto come un'unica cartella compressa. Nessuno strumento, solo il browser.
-- **Clone** (clonare): scaricare l'intero repo con uno strumento a riga di comando. Per il corso non serve: usi il ZIP.
+- **Clone** (clonare): scaricare l'intero repo con uno strumento a riga di comando. Se segui il modo più semplice del README, lo fa Claude per te; a mano usi lo ZIP.
 - **Commit**: una modifica salvata, con data e una breve descrizione. La storia di un progetto è una fila di commit.
 - **Branch** (ramo): una versione del progetto. Quella principale si chiama quasi sempre "main". Per ora non ti serve.
 - **Issue** e **Pull request**: strumenti con cui gli sviluppatori segnalano problemi e propongono modifiche. Non ti servono per il corso; se li vedi, ora sai cosa sono.
 - **Star** (la stellina in alto): un "mi piace" / segnalibro per ritrovare un repo più tardi.
 
-## Come scarichi il materiale di questa lezione
+## Come scarichi il materiale di questo modulo
 
 Il link al repo lo trovi su Skool, nella classroom di AlchemIA. Scarica solo da quel link.
 

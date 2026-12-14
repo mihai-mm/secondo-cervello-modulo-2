@@ -2,7 +2,7 @@
 
 Questo è un file guidato: lo dai al tuo Claude e lui ti accompagna, un passo alla volta, a costruire la skill `/recap-call` (nel tuo pacchetto le skill si chiamano anche procedure): quella che dalla registrazione di una call con un cliente o un collaboratore tira fuori un recap ordinato, sempre con la stessa struttura.
 
-È la stessa strada che hai visto in aula con `/recap-discovery`: il lavoro a mano una volta, lo correggi e lo approvi, poi lo trasformi in un comando.
+È la stessa strada che hai visto nei video con `/recap-discovery`: il lavoro a mano una volta, lo correggi e lo approvi, poi lo trasformi in un comando.
 
 Non devi sapere niente di tecnico. Devi solo avere una trascrizione di call da usare.
 
@@ -15,8 +15,8 @@ Non devi sapere niente di tecnico. Devi solo avere una trascrizione di call da u
 
 ## Cosa ti serve prima di partire
 
-- L'app di Claude per computer, con aperta la cartella del tuo vault (quella della Lezione 0).
-- **La trascrizione di una call** con un cliente o un collaboratore: una tua vera, oppure quella di esempio che trovi nella lezione, «Trascrizione - Birrificio Tre Pini». Se hai messo la cartella scaricata in `0-Inbox/`, la trovi già lì dentro. Altrimenti mettila in `0-Inbox/`, oppure tienila pronta da incollare in chat.
+- L'app di Claude per computer, con aperta la cartella del tuo vault (quella del Modulo 1).
+- **La trascrizione di una call** con un cliente o un collaboratore: una tua vera, oppure quella di esempio che trovi in questa cartella, «Trascrizione - Birrificio Tre Pini». Se hai messo la cartella scaricata in `0-Inbox/`, la trovi già lì dentro. Altrimenti mettila in `0-Inbox/`, oppure tienila pronta da incollare in chat.
 - Se usi una tua trascrizione: un file di testo o un testo incollato. Un file Word (.docx) Claude non lo legge direttamente: copia il testo e incollalo in chat. Un PDF lungo più di 10 pagine chiede un programma in più sul Mac: meglio incollare il testo.
 
 > Nota: `/recap-call` è per le call **operative** con clienti o collaboratori già acquisiti (cosa avete deciso, chi fa cosa). È diversa dalla `/recap-discovery`, che è per la call commerciale con un potenziale cliente e serve a fare la proposta.
@@ -41,8 +41,7 @@ Nella cartella scaricata trovi anche `skill-pronte/recap-call/`: la skill già f
 
 ## Se qualcosa non va
 
-- **In aula**: scrivilo in chat o alza la mano. Se il problema è di molti, lo risolviamo davanti a tutti. Se è solo tuo, ti aiuto a parte o nel gruppo WhatsApp del corso: non serve fermare tutti.
-- **A casa**: chiedi a Claude e mostragli lo screenshot, come nella Lezione 0.
+- **Se ti blocchi**: chiedi prima a Claude e mostragli lo screenshot, come nel Modulo 1. Se non basta, scrivi nella community AlchemIA su Skool.
 - Le richieste che puoi vedere: l'app può chiederti il permesso di scrivere dentro `.claude/` (succede al Passo 4, te lo spiega prima), e il Mac può chiederti se «Claude» può accedere a Documenti, Scrivania o Download (va consentito).
 
 ---
@@ -180,7 +179,7 @@ Quando il recap e il salvataggio ti convincono, il lavoro diventa un comando, co
 
 Con il Birrificio Tre Pini il controllo non ha niente da confrontare: è un cliente appena nato e il suo `MEMORY.md` non ha decisioni. Per vederlo in azione ci sono due strade.
 
-- [ ] **Sul tuo progetto della Lezione 0**: se il suo `MEMORY.md` ha già delle decisioni, usa `/recap-call` con una tua trascrizione recente e guarda se segnala qualcosa.
+- [ ] **Sul tuo progetto del Modulo 1**: se il suo `MEMORY.md` ha già delle decisioni, usa `/recap-call` con una tua trascrizione recente e guarda se segnala qualcosa.
 - [ ] **Con una prova guidata sul Tre Pini**: l'utente dice di registrare nel `MEMORY.md` del Birrificio Tre Pini, **come decisione di prova**, che si parte dal sito e dalle schede prodotto e gli ordini dei locali vengono dopo. Claude annuncia la riga, aspetta il sì e la scrive marcandola "(di prova)". Poi si lancia `/recap-call` sulla stessa trascrizione: la skill deve segnalare che la call, dove si decide di partire dagli ordini, contraddice quella decisione. Alla fine l'utente elimina la riga di prova dal `MEMORY.md` (a mano o chiedendolo a Claude).
 
 **Output atteso**: il recap con, in evidenza, la contraddizione con la decisione registrata (data e motivo, ciò che è stato detto, il compromesso), senza una scelta fatta al posto tuo.
@@ -199,7 +198,7 @@ Questo file resta dov'è finché non decidi tu cosa farne.
 
 - Se la skill non ti convince, la sistemi parlando: dici a Claude cosa cambiare e lui la corregge. Non si riscrive il codice a mano.
 - Più la userai, più la affinerai. È normale che la prima versione non sia perfetta.
-- Registrare le decisioni nel `MEMORY.md` è un altro lavoro: lo affrontiamo la prossima volta. Per ora la skill le legge e ti avvisa.
+- Registrare le decisioni nel `MEMORY.md` è un altro lavoro: lo affrontiamo nel prossimo modulo. Per ora la skill le legge e ti avvisa.
 
 ---
 
@@ -211,7 +210,7 @@ Niente panico: la guida è fatta per ripartire. Apri l'app e una **conversazione
 
 Claude legge il registro, ti dice a che punto sei, e riparte **dal primo passo non spuntato**, senza rifarti le domande a cui hai già risposto. Scrivi per intero la frase, compreso il nome del file: se scrivi solo «riprendiamo la guida», Claude potrebbe avviare un'altra guida.
 
-Se hai perso il file, la repo della lezione contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub). Il registro riparte da zero, ma i file che hai già salvato nel vault restano lì: dillo a Claude al Passo 1.
+Se hai perso il file, la repo del modulo contiene tutto il materiale: scaricalo di nuovo (vedi Guida a GitHub). Il registro riparte da zero, ma i file che hai già salvato nel vault restano lì: dillo a Claude al Passo 1.
 
 ---
 
