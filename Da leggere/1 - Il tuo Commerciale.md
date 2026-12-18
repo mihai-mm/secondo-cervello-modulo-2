@@ -67,10 +67,10 @@ Una skill non scrive solo testo. Può:
 
 ## Come nasce la tua prima skill
 
-Il metodo è sempre lo stesso, e lo vedrai dal vivo:
+Il metodo è sempre lo stesso, e lo vedi nei video:
 
 1. **Fai il lavoro a mano una volta, bene.** Prendi una trascrizione e chiedi a Claude di elaborarla: un riassunto pulito di cosa serve al cliente.
-2. **Correggi e approva.** Leggi il risultato e dì a Claude cosa togliere e cosa aggiungere. Quando ti torna, lo approvi. È il passaggio che fa la differenza: **prima approvi un esempio, poi deleghi gli altri.**
+2. **Correggi e approva.** Leggi il risultato e di' a Claude cosa togliere e cosa aggiungere. Quando ti torna, lo approvi. È il passaggio che fa la differenza: **prima approvi un esempio, poi deleghi gli altri.**
 3. **Cristallizzalo.** Con l'esempio approvato in mano, dici a Claude: *"trasforma questo lavoro in una skill"*.
 4. **Ora hai un comando.** Da lì in poi quel lavoro lo richiami con una parola, e viene sempre uguale a come l'hai approvato.
 
@@ -99,7 +99,7 @@ Il secondo punto è quello che ti fa arrivare alla proposta sapendo già dove pr
 
 ## Dalla prima skill alla seconda
 
-Con lo stesso metodo costruirai poi la seconda skill, **`/crea-proposta`**, che dal recap genera la proposta vera e propria. Questa seconda la costruiamo col **Plan Mode**: Claude ti mostra il piano prima di scrivere, così correggi prima e non dopo. Il Plan Mode è una delle modalità dell'app (le altre sono Manual, Accept edits, Auto e Bypass permissions): lo scegli dal selettore accanto al tasto di invio, oppure con Cmd+Shift+M. Vale solo per la conversazione in corso. I dettagli, e la differenza con quello che il tuo pacchetto fa già in Auto, sono in Anatomia di una skill. Se vuoi partire subito, `/recap-discovery` e `/crea-proposta` già fatte sono in `skill-pronte/`.
+Con lo stesso metodo costruirai poi la seconda skill, **`/crea-proposta`**, che dal recap genera la proposta vera e propria. Questa seconda la costruiamo col **Plan Mode**: Claude ti mostra il piano prima di scrivere, così correggi prima e non dopo. Il Plan Mode è una delle modalità dell'app (le altre sono Manual, Accept edits, Auto e Bypass permissions): lo scegli dal selettore accanto al tasto di invio, oppure con Cmd+Maiusc+M. Vale solo per la conversazione in corso. I dettagli, e la differenza con quello che il tuo pacchetto fa già in Auto, sono in Anatomia di una skill. Se vuoi partire subito, `/recap-discovery` e `/crea-proposta` già fatte sono in `skill-pronte/`.
 
 ## La proposta: le 6 sezioni, sempre le stesse
 

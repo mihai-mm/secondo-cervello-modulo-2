@@ -153,7 +153,7 @@ Adesso il lavoro diventa un comando.
 
 **Output atteso**: il file `.claude/skills/<nome>/SKILL.md`, corto, che riassume il lavoro approvato.
 **Verifica**: scrivi `/` nella chat: nel menu deve comparire il nome della tua skill. Se non compare, scrivi `/reload-skills`. Per vedere il file: `.claude` non compare in Obsidian (nasconde le cartelle che iniziano con un punto, è normale); nel Finder premi Cmd+Maiusc+punto per mostrare i file nascosti, oppure chiedi a Claude di mostrarti il contenuto in chat.
-**Se non funziona**: se la richiesta di permesso viene rifiutata, la skill non viene scritta: Claude lo dice e ti chiede di riprovare consentendola. Se il permesso non compare e il file non c'è, incolla il messaggio che vedi: ne parliamo insieme.
+**Se non funziona**: se la richiesta di permesso viene rifiutata, la skill non viene scritta: Claude lo dice e ti chiede di riprovare consentendola. Se il permesso non compare e il file non c'è, mostra a Claude il messaggio che vedi, con lo screenshot. Se non si sblocca, scrivi nella community AlchemIA su Skool.
 
 ### Passo 6 - Provala in una conversazione nuova, su un secondo caso
 
@@ -181,7 +181,7 @@ Claude riepiloga in tre righe: quale attività hai trasformato, come si chiama l
 
 ### Compito per casa
 
-**Finisci la skill e usala su un caso vero della settimana.** Non una prova: un lavoro che dovevi fare comunque. Se vuoi, raccontalo a Mihai con un'email: cosa hai provato a costruire, cosa ha funzionato, cosa correggeresti.
+**Finisci la skill e usala su un caso vero della settimana.** Non una prova: un lavoro che dovevi fare comunque. Poi raccontalo a Mihai con un'email a mihai@mihaimoraru.net: cosa hai provato a costruire, cosa ha funzionato, cosa correggeresti. Non è obbligatorio, ma è compreso nel tuo percorso: la leggo e ti rispondo con le mie correzioni.
 
 ---
 

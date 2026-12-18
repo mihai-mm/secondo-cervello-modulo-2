@@ -46,7 +46,7 @@ Descrivi a Claude cosa vuoi ottenere. Prima di scrivere qualsiasi cosa, lui ti m
 
 Utile quando la skill è più articolata e vuoi controllare la direzione prima che parta. È il modo usato nei video per `/crea-proposta`.
 
-Il Plan Mode è una delle **modalità** dell'app: Manual, Accept edits, Plan, Auto, Bypass permissions. Si sceglie dal selettore accanto al tasto di invio, oppure con Cmd+Shift+M, e vale solo per la conversazione in corso: in quelle nuove non resta attivo.
+Il Plan Mode è una delle **modalità** dell'app: Manual, Accept edits, Plan, Auto, Bypass permissions. Si sceglie dal selettore accanto al tasto di invio, oppure con Cmd+Maiusc+M, e vale solo per la conversazione in corso: in quelle nuove non resta attivo.
 
 Attenzione a non confonderlo con un'altra cosa che già succede. Il tuo pacchetto lavora in modalità **Auto**, e il suo `CLAUDE.md` chiede a Claude di annunciare cosa sta per scrivere e di aspettare il tuo sì: lo fa per ogni file, uno alla volta. Il Plan Mode è diverso: approvi **come lo farà**, per intero, prima che cominci a lavorare. Prima il piano, poi il lavoro; non il permesso, file per file.
 

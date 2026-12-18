@@ -39,7 +39,7 @@ Il link al repo lo trovi su Skool, nella classroom di AlchemIA. Scarica solo da 
 
 Per **leggere** i documenti non devi installare niente: si aprono già formattati qui sul sito, basta cliccarci sopra.
 
-## Dal ZIP al tuo vault
+## Dallo ZIP al tuo vault
 
 Claude ha una regola: **lavora solo dentro il tuo vault.** Una cartella che resta nei Download, Claude non la legge e la guida non parte.
 

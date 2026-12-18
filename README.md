@@ -41,13 +41,13 @@ Claude ti dice cosa scarica e dove lo mette, aspetta il tuo sì e poi ti guida l
 - **`skill-pronte/`**: le skill del modulo già fatte: `recap-discovery` e `crea-proposta`, quelle che vedi nei video, e `recap-call`. Sono la rete di sicurezza se ti blocchi; la strada consigliata resta costruirle con le guide.
 - **`Guida a GitHub.md`**: cos'è GitHub e come scarichi il materiale.
 
-## Per chi finisce prima
+## Se vuoi andare oltre
 
 Interroga il tuo archivio: chiedi a Claude «cosa avevamo concordato con questo cliente? cosa preparo per il prossimo incontro?», chiedendogli sempre da quale file prende ogni risposta.
 
 ## Il compito per casa
 
-Finisci la skill della tua attività e usala su un caso vero di questa settimana. Non per esercizio: per lavoro. È lì che capisci quanto vale.
+Finisci la skill della tua attività e usala su un caso vero di questa settimana. Non per esercizio: per lavoro. È lì che capisci quanto vale. Poi raccontalo a Mihai con un'email a mihai@mihaimoraru.net: cosa hai provato a costruire, cosa ha funzionato, cosa correggeresti. Non è obbligatorio, ma è compreso nel tuo percorso: la leggo e ti rispondo con le mie correzioni.
 
 ## Se qualcosa non torna
 

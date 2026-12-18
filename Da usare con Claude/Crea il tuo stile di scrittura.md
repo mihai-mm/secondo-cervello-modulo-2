@@ -34,7 +34,7 @@ Non si costruisce a tavolino descrivendo il proprio tono ("professionale ma cord
 
 > leggi il file "Crea il tuo stile di scrittura.md" e seguilo
 
-Da lì in poi Claude ti guida lui. Se dal workshop hai già una skill di stile (per esempio `stile-email-clienti`), tienila: lo `STYLE.md` è un'altra cosa, Claude lo carica sempre senza che tu lo richiami. Quando vuoi fermarti, basta dire "ci fermiamo qui": per riprendere guarda «Se non hai finito» qui sotto.
+Da lì in poi Claude ti guida lui. Se hai già una skill di stile (per esempio `stile-email-clienti`), tienila: lo `STYLE.md` è un'altra cosa, Claude lo carica sempre senza che tu lo richiami. Quando vuoi fermarti, basta dire "ci fermiamo qui": per riprendere guarda «Se non hai finito» qui sotto.
 
 Un'avvertenza: non chiedere di «smistare l'inbox» finché non hai finito. Questo file deve restare dov'è, perché Claude ci scrive il registro dei passaggi.
 
